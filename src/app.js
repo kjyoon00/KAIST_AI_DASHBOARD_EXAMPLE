@@ -160,6 +160,114 @@ const projects = [
     sourceLabel: "KAIST News Center",
     sourceUrl:
       "https://www.kaist.ac.kr/newsen/html/news/?mng_no=54570&mode=V"
+  },
+  {
+    id: 10,
+    title: "AI 엔터테크 연구센터",
+    category: "콘텐츠 AI",
+    status: "협력",
+    updatedAt: "2025-04-09",
+    type: "산학 공동연구",
+    summary:
+      "KAIST와 갤럭시코퍼레이션이 설립한 연구센터로, AI 기반 인터랙티브 공연 기술과 몰입형 콘텐츠 등 엔터테크 융합 연구를 추진합니다.",
+    highlights: [
+      "갤럭시코퍼레이션과 공동 설립",
+      "K-콘텐츠 기술 확장형 AI 연구",
+      "예술·공학 융합 트랙"
+    ],
+    sourceLabel: "KAIST 뉴스",
+    sourceUrl:
+      "https://www.kaist.ac.kr/news/html/news/?mng_no=45530&mode=V"
+  },
+  {
+    id: 11,
+    title: "디지털바이오헬스AI연구센터 AI 스타펠로우십",
+    category: "의료 AI",
+    status: "진행중",
+    updatedAt: "2025-05-23",
+    type: "대형 국가과제",
+    summary:
+      "디지털바이오헬스AI연구센터가 AI 스타펠로우십에 선정되어, 질병 추론과 판단, 신약 발굴을 위한 바이오·의료 특화 AI 플랫폼을 2030년까지 개발합니다.",
+    highlights: [
+      "2025년 5월부터 2030년 12월까지 진행",
+      "총 115억 원 규모",
+      "삼성서울병원·네이버클라우드·히츠와 협력"
+    ],
+    sourceLabel: "KAIST 뉴스",
+    sourceUrl:
+      "https://news.kaist.ac.kr/news/html/news/?mng_no=46811&mode=V"
+  },
+  {
+    id: 12,
+    title: "인공지능반도체 스타트업 발굴 프로그램",
+    category: "AI 반도체",
+    status: "확장",
+    updatedAt: "2026-03-17",
+    type: "기술사업화",
+    summary:
+      "KAIST 연구실의 AI 반도체 요소기술을 발굴해 PoC와 창업으로 연결하는 프로그램으로, K-ASIC Center와 IT-AI융합연구소, 인공지능반도체대학원이 공동 추진합니다.",
+    highlights: [
+      "2026년도 연구실 모집 공고 기준",
+      "총 1.5억 원 내외 지원",
+      "기술 발굴부터 사업화 연계까지 포함"
+    ],
+    sourceLabel: "KAIST 전기및전자공학부",
+    sourceUrl:
+      "https://ee.kaist.ac.kr/notices/2026%EB%85%84%EB%8F%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85-%EB%B0%9C%EA%B5%B4-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%B0%B8%EA%B0%80/"
+  },
+  {
+    id: 13,
+    title: "AI Platform Center for Manufacturing",
+    category: "제조 AI",
+    status: "운영중",
+    updatedAt: "2026-03-31",
+    type: "연구센터",
+    summary:
+      "KAIST의 제조 AI 플랫폼 센터는 디지털 소재, 공정 AI, 스마트 물류, 로봇 제조, 인간-로봇 협업 등 자율 제조 핵심기술을 통합해 검증 가능한 테스트베드로 확산하는 것을 목표로 합니다.",
+    highlights: [
+      "자율 제조 핵심기술 통합",
+      "테스트베드 기반 실증 지향",
+      "산학연 확산과 인재 양성 목표"
+    ],
+    sourceLabel: "KAIST AIPCM",
+    sourceUrl:
+      "https://aipcm.kaist.ac.kr/"
+  },
+  {
+    id: 14,
+    title: "딥테크 스케일업 밸리 피지컬 AI 사업",
+    category: "피지컬 AI",
+    status: "확장",
+    updatedAt: "2026-01-27",
+    type: "사업화·생태계",
+    summary:
+      "KAIST가 과기정통부, 대전광역시와 함께 로봇 중심 피지컬 AI 전략을 추진하는 사업으로, 딥테크 기술의 사업화와 로봇 혁신 생태계 구축을 목표로 합니다.",
+    highlights: [
+      "2025년부터 3년 6개월 추진",
+      "총 136억 5천만 원 규모",
+      "로봇 얼라이언스 기반 확산 구조"
+    ],
+    sourceLabel: "KAIST 뉴스",
+    sourceUrl:
+      "https://www.kaist.ac.kr/news/html/news/?GotoPage=1&list_e_date=&list_s_date=&mng_no=55670&mode=V&skey=&sval=%EA%B3%BC%ED%95%99"
+  },
+  {
+    id: 15,
+    title: "AI for Global Development 포럼 및 연구 트랙",
+    category: "AI 정책",
+    status: "협력",
+    updatedAt: "2025-12-11",
+    type: "정책·국제협력",
+    summary:
+      "KAIST 과학기술과 글로벌발전 연구센터(G-CODEs)가 국제개발 분야에서 AI의 제도, 거버넌스, 포용적 혁신을 다루기 위해 운영하는 연구·포럼 트랙입니다.",
+    highlights: [
+      "KAIDEC와 공동 포럼 개최",
+      "개발협력과 AI 거버넌스 접점 탐색",
+      "정책·제도 중심의 AI 확산 연구"
+    ],
+    sourceLabel: "KAIST 뉴스",
+    sourceUrl:
+      "https://kaist.ac.kr/news/html/news/?GotoPage=1&list_e_date=&list_s_date=&mng_no=55750&mode=V&skey=keyword&sval=AI+%EC%A0%95%EC%B1%85"
   }
 ];
 
